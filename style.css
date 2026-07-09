@@ -1,0 +1,135 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* nav section start */
+.container {
+    max-width: 1320px;
+    margin: 0 auto
+}
+
+.nav-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-img {
+    padding: 10px 6px;
+    margin: 8px 8px;
+}
+
+.nav-menu {
+
+    a {
+        text-decoration: none;
+        margin: 12px;
+        color: #575757;
+    }
+
+}
+
+.common-btn {
+    padding: 12px 42px;
+    color: white;
+    background-color: #1D4ED8;
+    border: none;
+    border-radius: 10px;
+}
+
+/* nav section end */
+
+/* Baner secrion start */
+
+.hero-section {
+    background-image: linear-gradient(to right,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.75)), url(./image/banner.jpg);
+    width: 100%;
+    height: 1086px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-section-content {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+
+.hero-btn {
+    margin-top: 733px;
+}
+
+.hero-content {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    p {
+        width: 700px;
+        text-align: center;
+        align-items: center;
+        display: flex;
+    }
+
+    h1 {
+        font-size: 80px;
+    }
+
+    span {
+        font-style: italic;
+    }
+}
+/* Baner secrion end */
+
+/* Meet the Speakers Section start */
+
+.meet-the-speakers{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 32px;
+}
+.meet-the-speakers-h1{
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 56px;
+    font-size: 26px;
+    
+}
+.meet-the-speakers-card{
+    border: 1px solid #e3dddd;
+    border-radius: 10px;
+    h3{
+        padding-left: 24px;
+        padding-bottom: 8px;
+    }
+    p{
+        padding-left: 24px;
+        padding-bottom: 8px;
+        color: #2563EB;
+    }
+    img{
+        padding-bottom: 8px;
+        border-radius: 10px 10px 0px 0px;
+    }
+}
+#identity{
+    color: #575757 !important;
+}
+/* Meet the Speakers Section end */

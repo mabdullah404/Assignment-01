@@ -5,6 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Assignment-01</title>
     <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <!-- header section start  -->
@@ -13,10 +26,10 @@
         <div class="nav-section">
           <div class="nav-logo">
             <div class="nav-img">
-              <img src="./image/logo-mini.png" alt="" />
+              <img src="./image/min-logo.png" alt="" />
             </div>
             <div class="nav-content">
-              <h2>
+              <h2 class="nav-font">
                 DEVCONF <br />
                 2026
               </h2>
@@ -177,54 +190,64 @@
     <!-- Secure Your Spot (Pricing) Section end -->
 
     <!-- PLACEHOLDER SECTION start -->
-    <section class="innovation">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Experience the Innovation Lab</h2>
-          <p>
-            Explore hands-on experiences designed to inspire developers,
-            creators, and future tech leaders.
-          </p>
+    <section class="devconnect-hub">
+  <div class="container">
+    <header class="section-header">
+      <h2>Build Connections That Last Beyond DevConf</h2>
+      <p>
+        Meet peers, discover opportunities, and collaborate with innovators in
+        dedicated spaces designed to spark meaningful relationships.
+      </p>
+    </header>
+
+    <div class="hub-grid">
+      <article class="hub-card">
+        <span class="hub-icon">🤝</span>
+        <h3>Networking Lounge</h3>
+        <p>Relax, exchange ideas, and build lasting professional connections with fellow attendees.</p>
+      </article>
+
+      <article class="hub-card">
+        <span class="hub-icon">💼</span>
+        <h3>Career Corner</h3>
+        <p>Connect with recruiters and mentors to explore new roles and career pathways.</p>
+      </article>
+
+      <article class="hub-card">
+        <span class="hub-icon">🚀</span>
+        <h3>Startup Matchmaking</h3>
+        <p>Find co-founders, investors, and collaborators ready to turn bold ideas into reality.</p>
+      </article>
+
+      <article class="hub-card">
+        <span class="hub-icon">🌐</span>
+        <h3>Open Source Zone</h3>
+        <p>Join maintainers and contributors to share knowledge and launch impactful projects together.</p>
+      </article>
+    </div>
+
+    <footer class="hub-cta">
+      <h3>Ready to Grow Your Network?</h3>
+      <a href="#" class="btn-primary">Join DevConf 2026</a>
+    </footer>
+  </div>
+</section>
+    <!-- PLACEHOLDER SECTION End -->
+
+    <!-- Footer  Section Start -->
+    <section class="Footer">
+      <div class="container footer-section">
+        <div class="left-side">
+          <img src="image/logo-mini.png" alt="" />
+          <p>© 2026 DevConf. All rights reserved.</p>
         </div>
 
-        <div class="innovation-grid">
-          <div class="innovation-card">
-            <div class="icon">🤖</div>
-            <h3>AI Playground</h3>
-            <p>
-              Build, test, and experiment with cutting-edge AI tools and
-              real-world machine learning demos.
-            </p>
-          </div>
-
-          <div class="innovation-card">
-            <div class="icon">💻</div>
-            <h3>Live Coding Arena</h3>
-            <p>
-              Watch expert developers solve real coding challenges and explain
-              their thinking step by step.
-            </p>
-          </div>
-
-          <div class="innovation-card">
-            <div class="icon">🚀</div>
-            <h3>Startup Showcase</h3>
-            <p>
-              Meet innovative startups, discover new products, and connect with
-              founders and investors.
-            </p>
-          </div>
-
-          <div class="innovation-card">
-            <div class="icon">🎮</div>
-            <h3>Tech Challenge</h3>
-            <p>
-              Participate in mini hackathons, quizzes, and coding games to win
-              exciting prizes.
-            </p>
-          </div>
+        <div class="Right-side">
+          <a href="">Privacy Policy</a>
+          <a href="">Terms of Service</a>
         </div>
       </div>
     </section>
+    <!-- Footer  Section End -->
   </body>
 </html>

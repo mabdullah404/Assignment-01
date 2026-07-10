@@ -133,3 +133,106 @@
     color: #575757 !important;
 }
 /* Meet the Speakers Section end */
+
+/* secure section start */
+.secure{
+    margin-bottom: 100px;
+}
+.secure-head{
+    text-align: center;
+    font-size: 18px;
+    padding: 30px;
+    p{
+        padding-top: 13px;
+        color: #575757;
+    }
+}
+.secure-card-common{
+    padding:32px;
+    h2{
+        color: white;
+        font-size: 40px;
+    }
+    span{
+        color: #93C5FD;
+    }
+    p{
+        color: #888888;
+    }
+}
+.per-person{
+    color: #aba0a0;
+}
+.secure-card-div{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+    margin-left: 60px;
+}
+
+.secure-card{
+    border: 1px solid rgb(191, 189, 189);
+    width: 340px;
+    height: 420px;
+    border-radius: 10px;
+}
+
+.secure-btn{
+    width: 250px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 42px;
+}
+.secure-btn-pro{
+    margin-bottom: 50px;
+}
+.secure-btn-div{
+    padding-bottom: 20px;
+}
+
+.pro-card{
+    background-color: #0D1B2A;
+}
+.secure-content-ul-pro{
+    color: #d6c5c5;
+}
+
+.secure-ul-li{
+    margin-top: -40px;
+
+    li{
+        padding: 5px;
+        
+    }
+}
+.secure-ul-li li::marker{
+    color: #2563EB;
+
+}
+.secure-hr{
+    margin-bottom: 13px;
+    width: 80%;
+    margin-left: 32px;
+}
+.secure-btn-pro button{
+    background-color: #1D4ED8;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+.secure-btn-normal{
+    border-radius: 8px;
+    border: none;
+    border: 1px solid #2563EB;
+     background-color: white;
+
+}
+.secure-btn-team{
+    border-radius: 8px;
+    border: none;
+    border: 1px solid black;
+    background-color: white;
+}
+/* secure section end */
